@@ -33,6 +33,7 @@
 | /kdadmin removeally <ally> <kingdom> | Remove an ally for the kingdom | kingdoms.admin.removeally |
 | /kdadmin removeenemy <enemy> <kingdom> | Remove an enemy for the kingdom | kingdoms.admin.removeenemy |
 | /kdadmin about | Show all information about the plugin | - |
+| /kdadmin reload | Reload the configuration files | kingdoms.admin.reload |
 
 ## User commands [(top)](#kingdoms-commands--permissions)
 | User commands | Description | Rank |
