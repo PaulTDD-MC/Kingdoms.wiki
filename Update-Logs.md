@@ -1,6 +1,10 @@
 ## Kingdoms update logs
 ***
 
+- 1.4
+  - Added /kdadmin about command
+  - Fixed admin help menu
+  - Fixed reload command not showing in admin help menu
 - 1.3
   - Added /kd neutral command
 - 1.2
