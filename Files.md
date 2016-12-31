@@ -8,11 +8,16 @@ Get an explanation of the files
 ### Config file [(top)](#kingdoms-files)
 ```
 # Default config for Kingdoms
-# 
+
 # Kingdoms
 settings:
-  # Let Kingdoms handle chat prefixes
   use-kingdoms-prefix: true
+
+  # Put the world in the list, where you want Kingdoms to be enabled
+  enabled-worlds:
+  - world
+  - world_nether
+  - world_the_end
 
 # Ally requests are stored here
 requests:
