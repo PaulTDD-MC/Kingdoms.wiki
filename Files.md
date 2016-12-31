@@ -1,0 +1,160 @@
+## Kingdoms files
+Get an explanation of the files
+***
+
+* Config file
+
+
+### Config file [(top)](#kingdoms-files)
+```
+# Default config for Kingdoms
+# 
+# Kingdoms
+settings:
+  # Let Kingdoms handle chat prefixes
+  use-kingdoms-prefix: true
+
+# Ally requests are stored here
+requests:
+
+# Kingdom invites are stored here
+invites:
+```
+
+
+### Kingoms file [(top)](#kingdoms-file)
+```
+# Here are all kingdoms stored
+
+kingdoms:
+  # Kingdom name
+  kingdom:
+    king: ''
+    dukes: ''
+    generals: ''
+    soldiers: ''
+    users: ''
+    prefix: ''
+    allies: ''
+    enemies: ''
+```
+
+### Messages file [(top)](#kingdoms-file)
+```
+# Messages file for Kingdoms
+# by: PaulTDD
+#
+# Placeholders:
+# %kingdom% = target Kingdom
+# %ally% = ally
+# %enemy% = enemy
+# %player% = player
+# %prefix% = prefix
+# Not all placeholders are compatible with all messages!
+messages:
+    kingdom-created: "&aKingdom %kingdom% has succesfully been created!"
+    kingdom-removed: "&cKingdom %kingdom% has succesfully been removed!"
+    kingdom-already-exists: "&cKingdom %kingdom% already exists!"
+
+    # Rank set
+    king-set: "&a%player% has been set as king for %kingdom% succesfully"
+    duke-set: "&a%player% has been set as duke for %kingdom% succesfully"
+    general-set: "&a%player% has been set as general for %kingdom% succesfully"
+    soldier-set: "&a%player% has been set as soldier for %kingdom% succesfully"
+    peasant-set: "&a%player% has been set as peasant for %kingdom% succesfully"
+
+    # Interaction set
+    ally-set: "&aAlly %ally% has been set for %kingdom% succesfully"
+    enemy-set: "&aEnemy %enemy% has been set for %kingdom% succesfully"
+    enemy-declared: "&aSuccesfully made %kingdom% as an enemy"
+
+    # Already rank
+    player-already-duke: "&c%player% is already a duke"
+    player-already-general: "&c%player% is already a general"
+    player-already-soldier: "&c%player% is already a soldier"
+    player-already-peasant: "&c%player% is already a peasant"
+    player-already-rank: "&c%player% already has a rank"
+
+    # Already interaction
+    kingdom-already-ally: "&c%ally% is already an ally"
+    kingdom-already-enemy: "&c%enemy% is already an enemy"
+
+    # Not rank
+    player-not-duke: "&c%player% isn't a duke"
+    player-not-general: "&c%player% isn't a general"
+    player-not-soldier: "&cT%player% isn't a soldier"
+    player-not-peasant: "&c%player% isn't a peasant"
+
+    # Not interaction
+    kingdom-not-ally: "&cKingdom %kingdom% isn't an ally"
+    kingdom-not-enemy: "&cKingdom %kingdom% isn't an enemy"
+
+    # Removed rank
+    duke-removed: "&aDuke %player% has been removed for %kingdom% succesfully"
+    general-removed: "&aGeneral %player% has been removed for %kingdom% succesfully"
+    soldier-removed: "&aSoldier %player% has been removed for %kingdom% succesfully"
+    peasant-removed: "&aPeasant %player% has been removed for %kingdom% succesfully"
+
+    # Removed interaction
+    ally-removed: "&aAlly %ally% has been removed succesfully"
+    enemy-removed: "&aEnemy %enemy% has been removed succesfully"
+
+    # Spare messages
+    prefix-set: "&aPrefix has been set succesfully to %prefix%"
+    kingdom-not-found: "&cKingdom %kingdom% couldn't be found!"
+    player-not-found: "&c%player% couldn't be found!"
+    insufficient-arguments: "&cInsufficient arguments!"
+    no-permission: "&cYou are not allowed to use this command."
+    command-does-not-exist: "&cThis command doesn't exist"
+    must-be-king: "&cYou must be the king of %kingdom% to use this command"
+    player-not-in-same-kingdom: "&c%player% must be in the same kingdom as you (%kingdom%)"
+    player-already-in-kingdom: "&c%player% is already in the kingdom %kingdom%"
+    inviting: "&aYou have invited %player% to %kingdom%"
+    invited: "&aYou have been invited by %kingdom%"
+
+    # New rank
+    new-rank-king: "&aYou are the king of %kingdom% now"
+    new-rank-duke: "&aYou are a duke of %kingdom% now"
+    new-rank-general: "&aYou are a general of %kingdom% now"
+    new-rank-soldier: "&aYou are a soldier of %kingdom% now"
+    new-rank-peasant: "&aYou are a peasant of %kingdom% now"
+    player-is-king: "&cYou are the king, use '/kd makeking' first"
+
+    # Requests
+    request-send: "&aYou have send an request to %kingdom%"
+    request-accepted: "&aYour request has been accepted by %kingdom%"
+    request-accepting: "&aYou have accepted %kingdom%'s request"
+    request-denied: "&cYour request has been denied by %kingdom%"
+    request-deniing: "&aYou have denied %kingdom%'s request"
+    request-ally-recieved: "&aKingdom %kingdom% has send you an ally request"
+    cannot-request-self: "&cYou can not request your own kingdom"
+    already-requesting: "&cYou already send a request to %kingdom%"
+    already-inviting: "&cYou already send a request to %player%"
+    request-not-found: "&cYou haven't recieved an request from %kingdom%"
+    kingdom-neutral: "&aSuccesfully made %kingdom% neutral"
+    joined-kingdom: "&aYou have joined %kingdom%"
+    kicked-player: "&aSuccesfully kicked %player%"
+    kicked: "&cYou have been kicked from the kingdom %kingdom%"
+    not-allowed-to-wear: "&cYou are not allowed to wear this"
+    not-allowed-to-craft: "&cYou are not allowed to craft this"
+    left: "&aYou left %kingdom% succesfully"
+    not-in-kingdom: "&cYou are not in a kingdom"
+
+# Prefixes
+prefixes:
+    king: '&f[&3&lKing&f]&8'
+    duke: '&f[&3&lDuke&f]&8'
+    general: '&f[&3&lGeneral&f]&8'
+    soldier: '&f[&3&lSoldier&f]&8'
+    message: '&f'
+```
+
+### Users file [(top)](#kingdoms-file)
+```
+# Users file
+
+users:
+  PaulTDD:
+    kingdom: default
+    rank: default
+```
