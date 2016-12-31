@@ -7,7 +7,7 @@
 
 ### Admin Commands (kingdoms.admin.*) [(top)](#kingdoms-command--permissions)
 | Admin Commands | Description | Permission | 
-| :--- | :--- |:--- |
+| :--- | :--- | :--- |
 | /kdadmin help <page> | Display the help pages | kingdoms.admin.help |
 | /kdadmin kingdoms | List all kingdoms | kingdoms.admin.list |
 | /kdadmin createkigndom <kingdom> | Create a kingdom | kingdoms.admin.createkingdom |
