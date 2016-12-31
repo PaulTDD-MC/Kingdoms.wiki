@@ -1,6 +1,8 @@
 ## Kingdoms update logs
 ***
 
+- 1.3
+  - Added /kd neutral command
 - 1.2
   - Added /kd leave command
   - Added /kd kick command
