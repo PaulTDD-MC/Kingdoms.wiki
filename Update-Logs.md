@@ -6,10 +6,11 @@
 - 1.3
   - Added /kd neutral command
 - 1.2
-  - Added /leave command
-  - Added /kick command
+  - Added /kd leave command
+  - Added /kd kick command
+  - Added /kd info command
 - 1.1
   - Added admin command to set prefixes
-  - Added /invite command
+  - Added /kd invite command
 - 1.0
   - First Kingdoms release
