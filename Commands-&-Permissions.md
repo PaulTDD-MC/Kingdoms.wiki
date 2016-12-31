@@ -7,7 +7,7 @@
 
 ### Admin Commands (kingdoms.admin.*) [(top)](#kingdoms-command--permissions)
 | Admin Commands | Description | Permission | 
-| :---: | :---: |:---: |
+| :--- | :--- |:--- |
 | /kdadmin help <page> | Display the help pages | kingdoms.admin.help |
 | /kdadmin kingdoms | List all kingdoms | kingdoms.admin.list |
 | /kdadmin createkigndom <kingdom> | Create a kingdom | kingdoms.admin.createkingdom |
@@ -36,7 +36,7 @@
 
 ## User commands [(top)](#kingdoms-commands--permissions)
 | User commands | Description | Rank |
-| :---: | :---: | :---: |
+| :--- | :--- | :--- |
 | /kd help <page> | Show the help pages | - |
 | /kd invite <player> | Invite a player to your kingdom | King |
 | /kd kick <player> | Kick a player out of your kingdom | King |
