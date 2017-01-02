@@ -2,7 +2,10 @@
 Get an explanation of the files
 ***
 
-* Config file
+* [Config file](#config-file-top)
+* [Kindgoms file](#kingdoms-file-top)
+* [Messages file](#messages-file-top)
+* [Users file](#users-file-top)
 
 
 ### Config file [(top)](#kingdoms-files)
