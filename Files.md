@@ -3,7 +3,7 @@ Get an explanation of the files
 ***
 
 * [Config file](#config-file-top)
-* [Kindgoms file](#kingdoms-file-top)
+* [Kindgoms file](#kingdom-file-top)
 * [Messages file](#messages-file-top)
 * [Users file](#users-file-top)
 
@@ -41,7 +41,7 @@ invites:
 ```
 
 
-### Kingoms file [(top)](#kingdoms-file)
+### Kingdom file [(top)](#kingdoms-file)
 ```
 # Here are all kingdoms stored
 
