@@ -19,6 +19,17 @@ settings:
   - world_nether
   - world_the_end
 
+  # Edit all rank names (will be lower case)
+  rank-names:
+    king: 'king'
+    duke: 'duke'
+    general: 'general'
+    soldier: 'soldier'
+    peasant: 'peasant'
+
+  # How often the scoreboard updates (in seconds)
+  scoreboard-update: 6
+
 # Ally requests are stored here
 requests:
 
