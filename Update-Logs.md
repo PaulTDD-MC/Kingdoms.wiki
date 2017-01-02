@@ -1,6 +1,12 @@
 ## Kingdoms update logs
 ***
 
+- 1.6
+  - Added scoreboard
+  - Added configurable rank names
+  - Fixed Admin command, setting ranks (player already having rank)
+- 1.5
+  - Added Enabled-worlds in config
 - 1.4
   - Added /kdadmin about command
   - Fixed admin help menu
