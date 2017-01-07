@@ -5,6 +5,9 @@
 * [Admin Commands](#admin-commands-kingdomsadmin-top)
 * [User Commands](#user-commands-top)
 
+[Addons](#addons-top)
+* [ChatColor](#chatcolor-commands-top)
+
 ### Admin Commands (kingdoms.admin.*) [(top)](#kingdoms-command--permissions)
 | Admin Commands | Description | Permission | 
 | :--- | :--- | :--- |
@@ -55,3 +58,11 @@
 | /kd neutral <kingdom> | Make the kingdom neutral | King |
 | /kd acceptinvite <kingdom> | Accept the invitation | - | 
 | /kd denyinvite <kingdom> | Deny the invitation | - |
+
+## Addons [(top)](#kingdoms-commands--permissions)
+### ChatColor Commands [(top)](#kingdoms-commands--permissions)
+| ChatColor Commands | Description | Permission |
+| :--- | :--- | :--- |
+| /chatcolor | Open the gui menu | kingdoms.chatcolor |
+|  | Allow bold modifier | kingdoms.chatcolor.bold |
+|  | Allow underlined modifier | kingdoms.chatcolor.underlined |
