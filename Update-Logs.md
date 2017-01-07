@@ -1,6 +1,9 @@
 ## Kingdoms update logs
 ***
 
+- 1.6.1
+  - Added user stats
+  - Added ChatColor Addon
 - 1.6
   - Added scoreboard
   - Added configurable rank names
