@@ -4,6 +4,8 @@
 - 1.6.2
   - Added chest protection
   - Added teleport signs
+  - Added /kd spawn
+  - Added /kd setspawn
   - Fixed some messages
 - 1.6.1
   - Added user stats
