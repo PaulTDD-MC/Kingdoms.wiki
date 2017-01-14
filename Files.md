@@ -11,33 +11,43 @@ Get an explanation of the files
 ### Config file [(top)](#kingdoms-files)
 ```
 # Default config for Kingdoms
-
+# 
 # Kingdoms
 settings:
+
+  # Let Kingdoms handle the chat
   use-kingdoms-prefix: true
 
-  # Put the world in the list, where you want Kingdoms to be enabled
+  # In which worlds should the plugin be enabled 
   enabled-worlds:
   - world
   - world_nether
   - world_the_end
 
-  # Edit all rank names (will be lower case)
+  # Rename all rank names
   rank-names:
-    king: 'king'
-    duke: 'duke'
-    general: 'general'
-    soldier: 'soldier'
-    peasant: 'peasant'
+    king: king
+    duke: duke
+    general: general
+    soldier: soldier
+    peasant: peasant
 
-  # How often the scoreboard updates (in seconds)
+  # How often should the scoreboard update, in seconds
   scoreboard-update: 6
 
-# Ally requests are stored here
-requests:
+  #Date format for the user file
+  date-format: dd-MM-yyyy HH:mm:ss
 
-# Kingdom invites are stored here
-invites:
+  # How should the playtime on the scoreboard display?
+  playtime-format: '%days%d, %hours%h, %minutes%m'
+  
+  # Cooldowns in seconds
+  cooldowns:
+    kd-spawn: 3600
+
+  # Protect all placed chests automatic
+  automatic-chest-protection: false
+
 ```
 
 
@@ -116,20 +126,7 @@ messages:
 
     # Removed interaction
     ally-removed: "&aAlly %ally% has been removed succesfully"
-    enemy-removed: "&aEnemy %enemy% has been removed succesfully"
-
-    # Spare messages
-    prefix-set: "&aPrefix has been set succesfully to %prefix%"
-    kingdom-not-found: "&cKingdom %kingdom% couldn't be found!"
-    player-not-found: "&c%player% couldn't be found!"
-    insufficient-arguments: "&cInsufficient arguments!"
-    no-permission: "&cYou are not allowed to use this command."
-    command-does-not-exist: "&cThis command doesn't exist"
-    must-be-king: "&cYou must be the king of %kingdom% to use this command"
-    player-not-in-same-kingdom: "&c%player% must be in the same kingdom as you (%kingdom%)"
-    player-already-in-kingdom: "&c%player% is already in the kingdom %kingdom%"
-    inviting: "&aYou have invited %player% to %kingdom%"
-    invited: "&aYou have been invited by %kingdom%"
+    enemy-removed: "&aEnemy %enemy% has been removed 
 
     # New rank
     new-rank-king: "&aYou are the king of %kingdom% now"
@@ -159,6 +156,22 @@ messages:
     left: "&aYou left %kingdom% succesfully"
     not-in-kingdom: "&cYou are not in a kingdom"
 
+    # Spare messages
+    prefix-set: "&aPrefix has been set succesfully to %prefix%"
+    kingdom-not-found: "&cKingdom %kingdom% couldn't be found!"
+    player-not-found: "&c%player% couldn't be found!"
+    insufficient-arguments: "&cInsufficient arguments!"
+    no-permission: "&cYou are not allowed to use this command."
+    command-does-not-exist: "&cThis command doesn't exist"
+    must-be-king: "&cYou must be the king of %kingdom% to use this command"
+    player-not-in-same-kingdom: "&c%player% must be in the same kingdom as you (%kingdom%)"
+    player-already-in-kingdom: "&c%player% is already in the kingdom %kingdom%"
+    inviting: "&aYou have invited %player% to %kingdom%"
+    invited: "&aYou have been invited by %kingdom%"
+    spawnpoint-set: "&aSpawnpoint for %kingdom% has been set to %location%"
+    chest-protected: '&cThis chest is protected'
+    chest-removed: "&aChest removed"
+
 # Prefixes
 prefixes:
     king: '&f[&3&lKing&f]&8'
@@ -174,6 +187,15 @@ prefixes:
 
 users:
   PaulTDD:
-    kingdom: default
-    rank: default
+    total-play-time:
+      minutes: 1
+      hours: 0
+      days: 0
+    last-logout: 14-01-2017 13:33:00
+    logout-location: world, -81, 83, 192
+    Player-UUID: 63ccd124-160e-417f-85a7-fea1eb1a31aa
+    rank: peasant
+    kingdom: kingdom
+    prefix: '&f'
+    message-prefix: '&f'
 ```
