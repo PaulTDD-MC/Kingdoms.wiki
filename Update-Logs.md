@@ -1,6 +1,10 @@
 ## Kingdoms update logs
 ***
 
+- 1.6.2
+  - Added chest protection
+  - Added teleport signs
+  - Fixed some messages
 - 1.6.1
   - Added user stats
   - Added ChatColor Addon
