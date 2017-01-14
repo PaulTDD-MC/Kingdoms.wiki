@@ -4,6 +4,7 @@
 
 * [Admin Commands](#admin-commands-kingdomsadmin-top)
 * [User Commands](#user-commands-top)
+* [Permissions](#signs-top)
 
 [Addons](#addons-top)
 * [ChatColor](#chatcolor-commands-top)
@@ -55,9 +56,18 @@
 | /kd acceptally <kingdom> | Accept the ally request | King |
 | /kd denyally <kingdom> | Deny the ally request | King |
 | /kd declareenemy <kingdom> | Make the kingdom an enemy | King |
+| /kd setspawn | Set the kingdom spawn | King |
 | /kd neutral <kingdom> | Make the kingdom neutral | King |
 | /kd acceptinvite <kingdom> | Accept the invitation | - | 
 | /kd denyinvite <kingdom> | Deny the invitation | - |
+| /kd spawn | Telepor to the kingdom spawn | - |
+
+### Permissions [(top)](#kingdoms-commands--permissions)
+| Description | Permission |
+| :--- | :--- |
+| Create teleport signs | kingdoms.admin.sign.create |
+| Open protected chests | kingdoms.admin.chest.protected |
+| Teleport permission (teleport to all kingdoms | kingdoms.sign.teleport |
 
 ## Addons [(top)](#kingdoms-commands--permissions)
 ### ChatColor Commands [(top)](#kingdoms-commands--permissions)
