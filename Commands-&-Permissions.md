@@ -36,31 +36,35 @@
 | /kdadmin addenemy <enemy> <kingdom> | Add an enemy for the kingdom | kingdoms.admin.addenemy |
 | /kdadmin removeally <ally> <kingdom> | Remove an ally for the kingdom | kingdoms.admin.removeally |
 | /kdadmin removeenemy <enemy> <kingdom> | Remove an enemy for the kingdom | kingdoms.admin.removeenemy |
+| /kdadmin setspawn <kingdom> | Set the spawnpoint for the kingdom | kingdoms.admin.setspawn |
+| /kdadmin delspawn <kingdom> | Remove the spawnpoint for the kingdom | kingdoms.admin.delspawn |
 | /kdadmin about | Show all information about the plugin | - |
 | /kdadmin reload | Reload the configuration files | kingdoms.admin.reload |
 
 ## User commands [(top)](#kingdoms-commands--permissions)
-| User commands | Description | Rank |
-| :--- | :--- | :--- |
-| /kd help <page> | Show the help pages | - |
-| /kd invite <player> | Invite a player to your kingdom | King |
-| /kd kick <player> | Kick a player out of your kingdom | King |
-| /kd info | Show all info about your kingdom | King |
-| /kd leave | Leave your current kingdom | - |
-| /kd makeking <player> | Make the player the king of your kingdom | King |
-| /kd makeduke <player> | Make the player a duke of your kingdom | King |
-| /kd makegeneral <player> | Make the player a general of your kingdom | King |
-| /kd makesoldier <player> | Make the player a soldier of your kingdom | King |
-| /kd makepeasant <player> | Make the player a peasant of your kingdom | King |
-| /kd requestally <kingdom> | Request to be ally with the kingdom | King |
-| /kd acceptally <kingdom> | Accept the ally request | King |
-| /kd denyally <kingdom> | Deny the ally request | King |
-| /kd declareenemy <kingdom> | Make the kingdom an enemy | King |
-| /kd setspawn | Set the kingdom spawn | King |
-| /kd neutral <kingdom> | Make the kingdom neutral | King |
-| /kd acceptinvite <kingdom> | Accept the invitation | - | 
-| /kd denyinvite <kingdom> | Deny the invitation | - |
-| /kd spawn | Telepor to the kingdom spawn | - |
+| User commands | Description |
+| :--- | :--- |
+| /kd help <page> | Show the help pages |
+| /kd invite <player> | Invite a player to your kingdom |
+| /kd kick <player> | Kick a player out of your kingdom |
+| /kd info | Show all info about your kingdom |
+| /kd leave | Leave your current kingdom |
+| /kd makeking <player> | Make the player the king of your kingdom |
+| /kd makeduke <player> | Make the player a duke of your kingdom |
+| /kd makegeneral <player> | Make the player a general of your kingdom |
+| /kd makesoldier <player> | Make the player a soldier of your kingdom |
+| /kd makepeasant <player> | Make the player a peasant of your kingdom |
+| /kd requestally <kingdom> | Request to be ally with the kingdom |
+| /kd acceptally <kingdom> | Accept the ally request |
+| /kd denyally <kingdom> | Deny the ally request |
+| /kd declareenemy <kingdom> | Make the kingdom an enemy |
+| /kd setspawn | Set the kingdom spawn |
+| /kd delspawn | Remove the kingdom spawn |
+| /kd neutral <kingdom> | Make the kingdom neutral |
+| /kd disband | Disband your kingdom |
+| /kd acceptinvite <kingdom> | Accept the invitation | 
+| /kd denyinvite <kingdom> | Deny the invitation |
+| /kd spawn | Telepor to the kingdom spawn |
 
 ### Permissions [(top)](#kingdoms-commands--permissions)
 | Description | Permission |
