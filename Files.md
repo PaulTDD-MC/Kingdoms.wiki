@@ -209,15 +209,16 @@ prefixes:
 
 users:
   PaulTDD:
-    total-play-time:
-      minutes: 1
-      hours: 0
-      days: 0
-    last-logout: 14-01-2017 13:33:00
-    logout-location: world, -81, 83, 192
     Player-UUID: 63ccd124-160e-417f-85a7-fea1eb1a31aa
     rank: peasant
     kingdom: kingdom
+    last-logout: 14-01-2017 13:33:00
+    logout-location: world, -81, 83, 192
+    total-play-time:
+      minutes: 0
+      hours: 0
+      days: 0
     prefix: '&f'
     message-prefix: '&f'
+    chests: 0
 ```
