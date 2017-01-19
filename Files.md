@@ -14,39 +14,61 @@ Get an explanation of the files
 # 
 # Kingdoms
 settings:
-
-  # Let Kingdoms handle the chat
   use-kingdoms-prefix: true
-
-  # In which worlds should the plugin be enabled 
+  
+  # Enabled worlds
   enabled-worlds:
   - world
   - world_nether
   - world_the_end
-
-  # Rename all rank names
+  
+  # Sign lines
+  signs:
+    teleport:
+      line-one: '&3[Kingdoms]'
+      line-two: '&7%kingdom%'
+    protect:
+      line-one: '&3[Kingdoms]'
+      line-two: '&9%allowance%'
+      line-three: '&8%player%'
+      
+  # Configurable rank names
   rank-names:
     king: king
     duke: duke
     general: general
     soldier: soldier
     peasant: peasant
-
-  # How often should the scoreboard update, in seconds
+    
+  # Scoreboard update time in seconds
   scoreboard-update: 6
-
-  #Date format for the user file
+  
+  # Date format, for user file
   date-format: dd-MM-yyyy HH:mm:ss
-
-  # How should the playtime on the scoreboard display?
+  
+  # Playtime format for on the scoreboard
   playtime-format: '%days%d, %hours%h, %minutes%m'
   
-  # Cooldowns in seconds
+  # Cooldown section in seconds
   cooldowns:
     kd-spawn: 3600
-
-  # Protect all placed chests automatic
-  automatic-chest-protection: false
+  
+  # Chests section
+  chests:
+    # Enable protected chests
+    allow-protected-chests: true
+    automatic-chest-protection: false
+    # amount of chests per rank, -1 for infinite
+    max-amount:
+      king: -1
+      duke: 5
+      general: 4
+      soldier: 2
+      peasant: 0
+      default: 0
+      
+requests: []
+invites: []
 
 ```
 
