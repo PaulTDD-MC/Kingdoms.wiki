@@ -190,9 +190,18 @@ messages:
     player-already-in-kingdom: "&c%player% is already in the kingdom %kingdom%"
     inviting: "&aYou have invited %player% to %kingdom%"
     invited: "&aYou have been invited by %kingdom%"
+    changed-chat-color: "&aYou changed your chat color to %color%this"
+    sign-created: "&aYou have succesfully created a sign"
+    sign-no-kingdom: "&cYou must insert a kingdom on line 2"
+    teleported: "&aYou have been teleported to the spawn of %kingdom%"
+    on-cooldown: "&cThis command is on cooldown &e(%cooldown% minutes)"
     spawnpoint-set: "&aSpawnpoint for %kingdom% has been set to %location%"
+    spawn-not-set: "&cThe spawn for %kingdom% hasn't been set yet"
+    spawnpoint-removed: "&aThe spawnpoint for the kingdom %kingdom% has been removed"
     chest-protected: '&cThis chest is protected'
     chest-removed: "&aChest removed"
+    nickname-set: "&aYour nickname has been set to %nickname%"    
+    max-chests: "&cYou have reached the max amount of protected chests"
 
 # Prefixes
 prefixes:
