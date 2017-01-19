@@ -1,6 +1,15 @@
 ## Kingdoms update logs
 ***
 
+- 1.6.3
+  - Added /kd delspawn
+  - Added /kd disband
+  - Added /kda setspawn <kingdom>
+  - Added /kda delspawn <kingdom>
+  - Added max amount of protected chests
+  - Added confiurable sign text
+  - Fixed /kda removekingdom <kingdom>
+  - Fixed scoreboard flicker
 - 1.6.2
   - Added chest protection
   - Added teleport signs
