@@ -7,6 +7,7 @@
   - Added pvp blocker
   - Added configurable commands
   - Added configurable help menus
+  - Added custom tablist names
   - Fixed up the plugin
   - Fixed scoreboard
 - 1.6.3
