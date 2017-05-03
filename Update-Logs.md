@@ -1,6 +1,14 @@
 ## Kingdoms update logs
 ***
 
+- 2.0.0
+  - Added double chest support for protected containers
+  - Added armor blocker
+  - Added pvp blocker
+  - Added configurable commands
+  - Added configurable help menus
+  - Fixed up the plugin
+  - Fixed scoreboard
 - 1.6.3
   - Added /kd delspawn
   - Added /kd disband
