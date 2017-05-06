@@ -1,7 +1,7 @@
 ## Screenshots for Kingdoms
 
 * 1: [Kingdoms]
-* 2: <kingdom name>
+* 2: {kingdom name}
 * 3: 
 * 4: 
 
@@ -10,7 +10,7 @@
 
 
 * 1: [Kingdoms]
-* 2: <private, kingdom, ally>
+* 2: {private, kingdom, ally}
 * 3:
 * 4:
 
