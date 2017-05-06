@@ -8,8 +8,11 @@ Welcome to the Kingdoms Wiki. You can find all info about the plugin here.
 * [Report a bug / question](https://github.com/PaulTDD-MC/Kingdoms/issues/new)
 
 ### Kingdoms Features [(top)](#kingdoms-wiki)
-* Create / Remove kingdoms
-* Add players to a kingdom
-* Remove players from a kingdom
-* Set inheritance with kingdoms
-* All customizable messages
+* Manage kingdoms
+* Chat management
+* Unlimited kingdoms
+* Admin commands
+* Non-flicker scoreboard
+* Configuration files (almost everything configurable)
+* Protected containers
+* Custom tablist names
