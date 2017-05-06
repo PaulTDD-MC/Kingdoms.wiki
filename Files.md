@@ -6,7 +6,7 @@ Get an explanation of the files
 * [Kindgoms file](#kingdom-file-top)
 * [Messages file](#messages-file-top)
 * [Users file](#users-file-top)
-* [Settings file](#settings-file-top)
+* [Commands file](#commands-file-top)
 
 
 ### Config file [(top)](#kingdoms-files)
@@ -184,7 +184,7 @@ settings:
 ```
 
 
-### Kingdom file [(top)](#kingdoms-file)
+### Kingdom file [(top)](#kingdoms-files)
 ```
 # Here are all kingdoms stored
 
@@ -207,7 +207,7 @@ kingdoms:
 
 ```
 
-### Messages file [(top)](#kingdoms-file)
+### Messages file [(top)](#kingdoms-files)
 ```
 messages:
     kingdom-created: "&aKingdom %kingdom% has succesfully been created!"
@@ -419,7 +419,7 @@ help-menu:
          - "&9/kda settings &f- &7Display the settings menu"
 ```
 
-### Users file [(top)](#kingdoms-file)
+### Users file [(top)](#kingdoms-files)
 ```
 # Users file
 
@@ -439,7 +439,7 @@ users:
 
 ```
 
-### Commands file [(top)](#kingdoms-file)
+### Commands file [(top)](#kingdoms-files)
 ```
 # Commands file
 
